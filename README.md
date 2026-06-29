@@ -10,7 +10,7 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=SwayamDevDubey&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=SwayamDevDubey&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SwayamDevDubey&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![](https://github-readme-stats.shion.dev/api/top-langs/?username=SwayamDevDubey&hide=html,css,javascript&theme=dark&hide_border=false&include_all_commits=false&count_private=false)](https://github.com/anuraghazra/github-readme-stats)<br/>
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=SwayamDevDubey&theme=radical&no-frame=false&no-bg=false&margin-w=4)
